@@ -6,6 +6,7 @@ research_methods = ["Virtual Reality", "Robotics"]
 [profile]
 name = "Anji Fujiwara"
 portrait = "images/profile-portrait.png"
+portrait_webp = "images/profile-portrait.webp"
 scholar = "https://scholar.google.com/citations?user=UvIvUX8AAAAJ"
 tags = ["Sensory-motor coupling", "Body Schema", "Neuroscience"]
 tags_en = ["Sensorimotor Coupling", "Body Schema", "Neuroscience"]

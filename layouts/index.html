@@ -38,7 +38,12 @@
 
         {{ with .Params.profile.portrait }}
           <figure class="portrait">
-            <img src="{{ . | relURL }}" alt="{{ $.Params.profile.name }}" width="1000" height="1000" fetchpriority="high" />
+            <picture>
+              {{ with $.Params.profile.portrait_webp }}
+                <source type="image/webp" srcset="{{ . | relURL }}" />
+              {{ end }}
+              <img src="{{ . | relURL }}" alt="{{ $.Params.profile.name }}" width="1000" height="1000" fetchpriority="high" />
+            </picture>
           </figure>
         {{ end }}
       </div>
