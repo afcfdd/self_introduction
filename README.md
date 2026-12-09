@@ -8,9 +8,8 @@ Notion の自己紹介ページをもとに作り直した、Hugo ベースの�
 - `content/_index.md`: プロフィール本文データ
 - `layouts/_default/baseof.html`: ベースレイアウト
 - `layouts/index.html`: トップページテンプレート
-- `static/css/main.css`: スタイル
-- `static/js/main.js`: モバイルメニューと表示アニメーション
-- `static/images/profile.png`: プロフィール画像
+- `assets/css/main.css`: スタイル
+- `static/images/profile-portrait.*`: プロフィール画像（WebP と PNG）
 - `.github/workflows/hugo.yml`: GitHub Pages デプロイ
 
 ## Local preview
