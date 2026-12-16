@@ -5,6 +5,9 @@ research_methods = ["Virtual Reality", "Robotics"]
 
 [profile]
 name = "Anji Fujiwara"
+university = "University of Tsukuba"
+university_ja = "筑波大学"
+orcid = "https://orcid.org/0009-0006-4514-267X"
 portrait = "images/profile-portrait.png"
 portrait_webp = "images/profile-portrait.webp"
 scholar = "https://scholar.google.com/citations?user=UvIvUX8AAAAJ"
@@ -65,10 +68,10 @@ title_en = "Focus"
 body_en = "I am interested in how high-dimensional information from channels used to infer the state of the external world is integrated into internal representations of the body's state and movement. I aim to infer human internal representations from perception and behavior when sensory input is manipulated in VR, and compare them with representations that robots learn through sensing and movement."
 
 [[publications]]
-authors = "Anji Fujiwara, Kosuke Shimizu, Keigo Matsumoto"
+authors = ["Anji Fujiwara", "Kosuke Shimizu", "Keigo Matsumoto"]
 title = "Where Is the Acting Self? A Cable-Driven Device for Studying Agency and Body Ownership across Visual Perspectives"
 venue = "Proceedings of the 32nd ACM Symposium on Virtual Reality Software and Technology"
-year = 2026
+published = "2026-11-16"
 url = "https://doi.org/10.1145/3822517.3849878"
 bibtex = '''@inproceedings{fujiwara2026acting,
   title={Where Is the Acting Self? A Cable-Driven Device for Studying Agency and Body Ownership across Visual Perspectives},
@@ -85,10 +88,10 @@ bibtex = '''@inproceedings{fujiwara2026acting,
 }'''
 
 [[publications]]
-authors = "Anji Fujiwara, Kodai Iwasaki, Tamami Watanabe, Hideaki Uchiyama"
+authors = ["Anji Fujiwara", "Kodai Iwasaki", "Tamami Watanabe", "Hideaki Uchiyama"]
 title = "Thermiapt: Sensory Perception of Quantitative Thermodynamics Concepts in Education"
 venue = "SIGGRAPH Asia 2024 Posters"
-year = 2024
+published = "2024-12-02"
 url = "https://doi.org/10.1145/3681756.3697966"
 bibtex = '''@inproceedings{fujiwara2024thermiapt,
   title={Thermiapt: Sensory Perception of Quantitative Thermodynamics Concepts in Education},

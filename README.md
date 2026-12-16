@@ -1,6 +1,6 @@
 # self_introduction
 
-Notion の自己紹介ページをもとに作り直した、Hugo ベースのシンプルなプロフィールサイトです。
+[Anji Fujiwara の個人サイト](https://afcfdd.github.io/self_introduction/) のソースコードです。Notion の自己紹介ページをもとに、Hugo で構築しています。
 
 ## Structure
 

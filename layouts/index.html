@@ -119,7 +119,7 @@
       <div class="publication-grid">
         {{ range .Params.publications }}
           <article class="card">
-            <p class="publication-citation">{{ .authors }}: <a href="{{ .url }}">{{ .title }}</a>, {{ .venue }}, {{ .year }}.</p>
+            <p class="publication-citation">{{ delimit .authors ", " }}: <a href="{{ .url }}">{{ .title }}</a>, {{ .venue }}, {{ time.Format "2006" .published }}.</p>
           </article>
         {{ end }}
       </div>
@@ -157,7 +157,7 @@
       <div class="site-footer-grid">
         <div class="footer-column footer-identity">
           <h2>{{ .Params.profile.name }}</h2>
-          <p><span class="lang lang-ja">筑波大学<br>情報メディア創成学類</span><span class="lang lang-en">University of Tsukuba<br>College of Media Arts, Science and Technology</span></p>
+          <p><span class="lang lang-ja">{{ .Params.profile.university_ja }}<br>情報メディア創成学類</span><span class="lang lang-en">{{ .Params.profile.university }}<br>College of Media Arts, Science and Technology</span></p>
           <a href="mailto:jjay.cfd@gmail.com">jjay.cfd@gmail.com</a>
           <a href="https://x.com/afcfd_" target="_blank" rel="noreferrer">X: @afcfd_</a>
         </div>

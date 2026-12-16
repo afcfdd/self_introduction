@@ -16,15 +16,42 @@
       <meta property="og:url" content="{{ .Permalink }}" />
       <meta property="og:image" content="{{ $portraitURL }}" />
       <meta property="og:image:alt" content="{{ $profile.name }}" />
+      {{ $personID := printf "%s#person" .Permalink }}
       {{ $person := dict
+        "@id" $personID
         "@type" "Person"
         "name" $profile.name
         "url" .Permalink
         "image" $portraitURL
         "description" $description
-        "sameAs" (slice $profile.scholar)
+        "affiliation" (dict "@type" "CollegeOrUniversity" "name" $profile.university "alternateName" $profile.university_ja)
+        "sameAs" (slice $profile.scholar $profile.orcid)
       }}
-      {{ $page := dict "@context" "https://schema.org" "@type" "ProfilePage" "url" .Permalink "mainEntity" $person }}
+      {{ $papers := slice }}
+      {{ range .Params.publications }}
+        {{ $authors := slice }}
+        {{ range .authors }}
+          {{ if eq . $profile.name }}
+            {{ $authors = $authors | append (dict "@id" $personID) }}
+          {{ else }}
+            {{ $authors = $authors | append (dict "@type" "Person" "name" .) }}
+          {{ end }}
+        {{ end }}
+        {{ $papers = $papers | append (dict
+          "@type" "ScholarlyArticle"
+          "headline" .title
+          "url" .url
+          "datePublished" .published
+          "author" $authors
+        ) }}
+      {{ end }}
+      {{ $page := dict
+        "@context" "https://schema.org"
+        "@type" "ProfilePage"
+        "url" .Permalink
+        "mainEntity" $person
+        "hasPart" $papers
+      }}
       <script type="application/ld+json">{{ $page | jsonify | safeJS }}</script>
     {{ end }}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
