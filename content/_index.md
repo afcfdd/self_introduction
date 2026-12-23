@@ -44,8 +44,7 @@ role_en = "Affiliated Student"
 
 [[research_base.affiliations]]
 name = "Beyond Reality Lab"
-# University listing while https://beyondrealitylab.org/ returns 404.
-url = "https://trios.tsukuba.ac.jp/ja/researcher/0000005038"
+url = "https://beyondrealitylab.org/"
 institution = "筑波大学 システム情報系"
 institution_en = "Faculty of Engineering, Information and Systems, University of Tsukuba"
 
